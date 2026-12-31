@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+      <title>Namespace neo_bpsys_wpf.Core.Models.Scene3D | neo-bpsys-wpf </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Namespace neo_bpsys_wpf.Core.Models.Scene3D | neo-bpsys-wpf ">
+      
+      
+      <link rel="icon" href="../public/favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="/">
+            <img id="logo" class="svg" src="../public/logo.webp" alt="neo-bpsys-wpf">
+            neo-bpsys-wpf
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="neo_bpsys_wpf.Core.Models.Scene3D">
+
+  <h1 id="neo_bpsys_wpf_Core_Models_Scene3D" data-uid="neo_bpsys_wpf.Core.Models.Scene3D" class="text-break">Namespace neo_bpsys_wpf.Core.Models.Scene3D</h1>
+  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="markdown level0 remarks"></div>
+
+    <h3 id="classes">
+Classes
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraKeyframe.html">CameraKeyframe</a></dt>
+      <dd><p>单个相机关键帧。
+定义相机在某个时间点的位置、看向方向和 up 方向。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraPathInterpolator.html">CameraPathInterpolator</a></dt>
+      <dd><p>相机路径插值器。
+位置用线性插值（Lerp），旋转方向用球面线性插值（Slerp），
+缓动由 EasingFactory 在归一化进度上应用。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraShot.html">CameraShot</a></dt>
+      <dd><p>可保存的摄像机机位（镜头）。
+记录切换到该镜头时的初始机位，以及切换后自动播放的运镜动画参数。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraShotEffect.html">CameraShotEffect</a></dt>
+      <dd><p>单个运镜效果。一个镜头可以叠加多个效果，每个效果有独立的幅度 / 时长 / 缓动 / 循环设置。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraShotKeyframe.html">CameraShotKeyframe</a></dt>
+      <dd><p>镜头关键帧：记录某一时刻的机位。相邻关键帧之间按起始帧的时长与缓动插值。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraShotPlayback.html">CameraShotPlayback</a></dt>
+      <dd><p>镜头直接播放时的显式默认行为；事件绑定可以独立指定自己的行为。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraTimeline.html">CameraTimeline</a></dt>
+      <dd><p>相机时间轴——按时间排序的一组关键帧。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.DirectorEventBinding.html">DirectorEventBinding</a></dt>
+      <dd><p>独立于镜头资源的事件绑定。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.DirectorPlan.html">DirectorPlan</a></dt>
+      <dd><p>显式版本 1 事件导演方案；缺省时保留原 TriggerAction 及引导运镜语义。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.EasingFactory.html">EasingFactory</a></dt>
+      <dd><p>缓动函数工厂——根据 EasingType 返回 WPF IEasingFunction。
+统一入口，避免各模块各自创建缓动函数。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DEnvironmentPreset.html">Scene3DEnvironmentPreset</a></dt>
+      <dd><p>保存的整体环境美术预设，不包含设备质量配置和外部天空资源。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DLightSettings.html">Scene3DLightSettings</a></dt>
+      <dd><p>一个软件自定义 Three.js 光源。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DLightingSettings.html">Scene3DLightingSettings</a></dt>
+      <dd><p>3D 场景灯光设置。
+各强度为倍率（1 = 默认亮度），色温用于整体调节主光冷暖。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.html">Scene3DRenderSettings</a></dt>
+      <dd><p>场景美术渲染设置；设备质量档位由客户端单独管理。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DSceneTransformSettings.html">Scene3DSceneTransformSettings</a></dt>
+      <dd><p>场景资源根节点的整体校准变换。</p>
+</dd>
+    </dl>
+    <h3 id="structs">
+Structs
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraState.html">CameraState</a></dt>
+      <dd><p>插值后的相机状态。</p>
+</dd>
+    </dl>
+    <h3 id="enums">
+Enums
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraShotDofMode.html">CameraShotDofMode</a></dt>
+      <dd><p>镜头对景深设置的覆盖模式；空值表示继承场景设置。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraShotMotion.html">CameraShotMotion</a></dt>
+      <dd><p>镜头自带的运镜动画类型。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraShotTarget.html">CameraShotTarget</a></dt>
+      <dd><p>镜头可选的构图及环绕目标。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.DirectorEvent.html">DirectorEvent</a></dt>
+      <dd><p>DirectorEvent 的业务选项。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.DirectorManualRecovery.html">DirectorManualRecovery</a></dt>
+      <dd><p>DirectorManualRecovery 的业务选项。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.DirectorShotEnd.html">DirectorShotEnd</a></dt>
+      <dd><p>DirectorShotEnd 的业务选项。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.DirectorTransition.html">DirectorTransition</a></dt>
+      <dd><p>DirectorTransition 的业务选项。</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.EasingType.html">EasingType</a></dt>
+      <dd><p>缓动函数类型（对应 WPF IEasingFunction）。</p>
+</dd>
+    </dl>
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <p>neo-bpsys-wpf &middot; 以 CC BY-NC-SA 4.0 许可协议授权</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

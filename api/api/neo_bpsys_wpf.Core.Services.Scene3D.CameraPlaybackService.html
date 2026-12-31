@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+      <title>Class CameraPlaybackService | neo-bpsys-wpf </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class CameraPlaybackService | neo-bpsys-wpf ">
+      
+      <meta name="description" content="相机时间轴回放服务。 负责按时钟驱动时间轴、产出 CameraState、处理暂停/继续/跳转/倍速。 内部使用 System.Diagnostics.Stopwatch 做高精度时钟， 避免 WPF DispatcherTimer 的帧对齐延迟。">
+      <link rel="icon" href="../public/favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="/">
+            <img id="logo" class="svg" src="../public/logo.webp" alt="neo-bpsys-wpf">
+            neo-bpsys-wpf
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService">
+
+
+
+  <h1 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService" class="text-break">
+Class CameraPlaybackService  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="neo_bpsys_wpf.html">neo_bpsys_wpf</a>.<a class="xref" href="neo_bpsys_wpf.Core.html">Core</a>.<a class="xref" href="neo_bpsys_wpf.Core.Services.html">Services</a>.<a class="xref" href="neo_bpsys_wpf.Core.Services.Scene3D.html">Scene3D</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>neo-bpsys-wpf.Core.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>相机时间轴回放服务。
+负责按时钟驱动时间轴、产出 CameraState、处理暂停/继续/跳转/倍速。
+内部使用 System.Diagnostics.Stopwatch 做高精度时钟，
+避免 WPF DispatcherTimer 的帧对齐延迟。</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class CameraPlaybackService : IDisposable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">CameraPlaybackService</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService__ctor_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.#ctor*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService__ctor" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.#ctor">
+  CameraPlaybackService()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CameraPlaybackService()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_CurrentTimeMs_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.CurrentTimeMs*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_CurrentTimeMs" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.CurrentTimeMs">
+  CurrentTimeMs
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>当前播放时间（毫秒）。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int CurrentTimeMs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_ElapsedTimeMs_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.ElapsedTimeMs*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_ElapsedTimeMs" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.ElapsedTimeMs">
+  ElapsedTimeMs
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>当前游标加已完成循环的播放时间（毫秒）；加载、停止和跳转会清除循环累计值。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double ElapsedTimeMs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_IsPlaying_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.IsPlaying*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_IsPlaying" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.IsPlaying">
+  IsPlaying
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否正在播放。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsPlaying { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Speed_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Speed*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Speed" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Speed">
+  Speed
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>倍速（0.5 = 半速，2.0 = 两倍速）。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double Speed { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Timeline_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Timeline*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Timeline" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Timeline">
+  Timeline
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>当前时间轴。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CameraTimeline? Timeline { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraTimeline.html">CameraTimeline</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_CreateDemoTimeline_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.CreateDemoTimeline*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_CreateDemoTimeline" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.CreateDemoTimeline">
+  CreateDemoTimeline()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>创建一个演示用的默认时间轴（环绕场景飞一圈）。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static CameraTimeline CreateDemoTimeline()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraTimeline.html">CameraTimeline</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Dispose_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Dispose*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Dispose" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Dispose">
+  Dispose()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Dispose()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Load_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Load*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Load_neo_bpsys_wpf_Core_Models_Scene3D_CameraTimeline_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Load(neo_bpsys_wpf.Core.Models.Scene3D.CameraTimeline)">
+  Load(CameraTimeline)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>加载时间轴。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Load(CameraTimeline timeline)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>timeline</code> <a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraTimeline.html">CameraTimeline</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Pause_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Pause*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Pause" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Pause">
+  Pause()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>暂停。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Pause()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Play_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Play*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Play" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Play">
+  Play()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>从当前位置开始播放。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Play()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Seek_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Seek*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Seek_System_Int32_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Seek(System.Int32)">
+  Seek(int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>跳转到指定时间。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Seek(int timeMs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>timeMs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Stop_" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Stop*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_Stop" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.Stop">
+  Stop()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>停止并回到起点。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Stop()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="events">Events
+</h2>
+
+
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_FrameUpdated" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.FrameUpdated">
+  FrameUpdated
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>每一帧的相机状态回调。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event EventHandler&lt;CameraState&gt;? FrameUpdated</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.eventhandler-1">EventHandler</a>&lt;<a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.CameraState.html">CameraState</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h3 id="neo_bpsys_wpf_Core_Services_Scene3D_CameraPlaybackService_PlaybackCompleted" data-uid="neo_bpsys_wpf.Core.Services.Scene3D.CameraPlaybackService.PlaybackCompleted">
+  PlaybackCompleted
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>播放结束事件（非循环时触发）。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event EventHandler? PlaybackCompleted</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.eventhandler">EventHandler</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Services/Scene3D/CameraPlaybackService.cs" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <p>neo-bpsys-wpf &middot; 以 CC BY-NC-SA 4.0 许可协议授权</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

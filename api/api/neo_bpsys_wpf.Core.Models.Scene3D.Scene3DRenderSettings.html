@@ -1,0 +1,1594 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+      <title>Class Scene3DRenderSettings | neo-bpsys-wpf </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Scene3DRenderSettings | neo-bpsys-wpf ">
+      
+      <meta name="description" content="场景美术渲染设置；设备质量档位由客户端单独管理。">
+      <link rel="icon" href="../public/favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="/">
+            <img id="logo" class="svg" src="../public/logo.webp" alt="neo-bpsys-wpf">
+            neo-bpsys-wpf
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings">
+
+
+
+  <h1 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings" class="text-break">
+Class Scene3DRenderSettings  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="neo_bpsys_wpf.html">neo_bpsys_wpf</a>.<a class="xref" href="neo_bpsys_wpf.Core.html">Core</a>.<a class="xref" href="neo_bpsys_wpf.Core.Models.html">Models</a>.<a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.html">Scene3D</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>neo-bpsys-wpf.Core.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>场景美术渲染设置；设备质量档位由客户端单独管理。</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class Scene3DRenderSettings</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><span class="xref">object</span></div>
+      <div><span class="xref">Scene3DRenderSettings</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings__ctor_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.#ctor*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings__ctor" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.#ctor">
+  Scene3DRenderSettings()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Scene3DRenderSettings()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_AoEnabled_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.AoEnabled*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_AoEnabled" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.AoEnabled">
+  AoEnabled
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否启用 GTAO 环境遮蔽。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool AoEnabled { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_AoIntensity_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.AoIntensity*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_AoIntensity" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.AoIntensity">
+  AoIntensity
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>GTAO 混合强度。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double AoIntensity { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_AoRadius_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.AoRadius*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_AoRadius" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.AoRadius">
+  AoRadius
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>GTAO 采样半径。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double AoRadius { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_BloomEnabled_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.BloomEnabled*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_BloomEnabled" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.BloomEnabled">
+  BloomEnabled
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否启用 Bloom。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool BloomEnabled { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_BloomRadius_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.BloomRadius*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_BloomRadius" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.BloomRadius">
+  BloomRadius
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Bloom 扩散半径。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double BloomRadius { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_BloomStrength_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.BloomStrength*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_BloomStrength" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.BloomStrength">
+  BloomStrength
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Bloom 强度。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double BloomStrength { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_BloomThreshold_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.BloomThreshold*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_BloomThreshold" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.BloomThreshold">
+  BloomThreshold
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Bloom 阈值。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double BloomThreshold { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ColorTemperature_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ColorTemperature*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ColorTemperature" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ColorTemperature">
+  ColorTemperature
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>色温偏移，-1 偏冷，+1 偏暖。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double ColorTemperature { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_Contrast_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.Contrast*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_Contrast" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.Contrast">
+  Contrast
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>线性空间对比度倍率。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double Contrast { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofAperture_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofAperture*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofAperture" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofAperture">
+  DofAperture
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>景深光圈系数。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double DofAperture { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofAutoFocus_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofAutoFocus*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofAutoFocus" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofAutoFocus">
+  DofAutoFocus
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否跟随指定角色槽位自动对焦。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool DofAutoFocus { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofEnabled_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofEnabled*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofEnabled" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofEnabled">
+  DofEnabled
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否启用景深；透明背景时客户端自动停用以保留 Alpha。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool DofEnabled { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofFocusDistance_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofFocusDistance*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofFocusDistance" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofFocusDistance">
+  DofFocusDistance
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>景深焦点距离，单位为场景单位。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double DofFocusDistance { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofFocusMode_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofFocusMode*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofFocusMode" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofFocusMode">
+  DofFocusMode
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>景深焦点模式；Manual、ShotTarget、Survivors、Lineup、Slot 或 CustomPoint。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string DofFocusMode { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofFocusPoint_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofFocusPoint*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofFocusPoint" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofFocusPoint">
+  DofFocusPoint
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>自定义空间焦点。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[] DofFocusPoint { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofFocusSlot_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofFocusSlot*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofFocusSlot" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofFocusSlot">
+  DofFocusSlot
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>自动对焦角色槽位，空值表示使用当前焦点距离。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int? DofFocusSlot { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofMaxBlur_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofMaxBlur*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_DofMaxBlur" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.DofMaxBlur">
+  DofMaxBlur
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>景深最大模糊程度。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double DofMaxBlur { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_Exposure_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.Exposure*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_Exposure" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.Exposure">
+  Exposure
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>渲染曝光倍率。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double Exposure { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_FogColor_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.FogColor*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_FogColor" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.FogColor">
+  FogColor
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>雾颜色。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string FogColor { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_FogDensity_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.FogDensity*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_FogDensity" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.FogDensity">
+  FogDensity
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>指数雾密度。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double FogDensity { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_FogFar_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.FogFar*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_FogFar" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.FogFar">
+  FogFar
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>线性雾结束距离。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double FogFar { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_FogMode_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.FogMode*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_FogMode" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.FogMode">
+  FogMode
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>场景雾效类型：None、Linear 或 Exponential。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string FogMode { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_FogNear_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.FogNear*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_FogNear" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.FogNear">
+  FogNear
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>线性雾起始距离。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double FogNear { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_HueShift_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.HueShift*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_HueShift" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.HueShift">
+  HueShift
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>色调环绕偏移，-0.5 到 +0.5 表示色相旋转的半圈范围。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double HueShift { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_LightingMode_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.LightingMode*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_LightingMode" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.LightingMode">
+  LightingMode
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>光照来源：Auto、Custom、Native 或 Mixed。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string LightingMode { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_Lights_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.Lights*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_Lights" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.Lights">
+  Lights
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>自定义光源列表。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;Scene3DLightSettings&gt; Lights { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DLightSettings.html">Scene3DLightSettings</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_NativeLightOverrides_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.NativeLightOverrides*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_NativeLightOverrides" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.NativeLightOverrides">
+  NativeLightOverrides
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>按场景原生灯光稳定标识保存的覆盖列表。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;Scene3DLightSettings&gt; NativeLightOverrides { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DLightSettings.html">Scene3DLightSettings</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_Saturation_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.Saturation*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_Saturation" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.Saturation">
+  Saturation
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>线性空间饱和度倍率。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double Saturation { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowBias_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowBias*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowBias" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowBias">
+  ShadowBias
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>阴影偏移。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double ShadowBias { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowCenter_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowCenter*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowCenter" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowCenter">
+  ShadowCenter
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>手动阴影覆盖中心，场景世界坐标。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double[] ShadowCenter { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowCenterMode_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowCenterMode*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowCenterMode" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowCenterMode">
+  ShadowCenterMode
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>阴影覆盖中心模式：Auto 跟随当前角色阵容，Manual 使用显式坐标。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string ShadowCenterMode { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowCoverage_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowCoverage*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowCoverage" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowCoverage">
+  ShadowCoverage
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>方向光阴影相机覆盖范围的边长，场景单位。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double ShadowCoverage { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowFar_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowFar*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowFar" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowFar">
+  ShadowFar
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>阴影相机远裁剪距离。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double ShadowFar { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowIntensity_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowIntensity*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowIntensity" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowIntensity">
+  ShadowIntensity
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>阴影强度，0 到 1。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double ShadowIntensity { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowMapSize_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowMapSize*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowMapSize" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowMapSize">
+  ShadowMapSize
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>阴影贴图尺寸，运行端还会按设备能力限制。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int ShadowMapSize { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowNear_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowNear*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowNear" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowNear">
+  ShadowNear
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>阴影相机近裁剪距离。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double ShadowNear { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowNormalBias_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowNormalBias*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowNormalBias" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowNormalBias">
+  ShadowNormalBias
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>阴影法线偏移。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double ShadowNormalBias { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowRadius_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowRadius*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowRadius" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowRadius">
+  ShadowRadius
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>软阴影采样半径。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double ShadowRadius { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowsEnabled_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowsEnabled*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ShadowsEnabled" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ShadowsEnabled">
+  ShadowsEnabled
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否启用实时阴影。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ShadowsEnabled { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ToneMapping_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ToneMapping*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_ToneMapping" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.ToneMapping">
+  ToneMapping
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Three.js 色调映射名称。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string ToneMapping { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_VignetteEnabled_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.VignetteEnabled*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_VignetteEnabled" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.VignetteEnabled">
+  VignetteEnabled
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>是否启用暗角。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool VignetteEnabled { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_VignetteRadius_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.VignetteRadius*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_VignetteRadius" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.VignetteRadius">
+  VignetteRadius
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>暗角影响范围，值越小越早进入暗角。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double VignetteRadius { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_VignetteSoftness_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.VignetteSoftness*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_VignetteSoftness" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.VignetteSoftness">
+  VignetteSoftness
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>暗角边缘柔和度。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double VignetteSoftness { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_VignetteStrength_" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.VignetteStrength*"></a>
+
+  <h3 id="neo_bpsys_wpf_Core_Models_Scene3D_Scene3DRenderSettings_VignetteStrength" data-uid="neo_bpsys_wpf.Core.Models.Scene3D.Scene3DRenderSettings.VignetteStrength">
+  VignetteStrength
+  <a class="header-action link-secondary" title="View source" href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>暗角强度。</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double VignetteStrength { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/PLFJY/neo-bpsys-wpf/blob/main/neo-bpsys-wpf.Core/Models/Scene3D/Scene3DRenderSettings.cs" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <p>neo-bpsys-wpf &middot; 以 CC BY-NC-SA 4.0 许可协议授权</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
